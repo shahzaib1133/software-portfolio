@@ -2,12 +2,15 @@
 <html lang="en">
 
 <head>
-	<title>Careers</title>
+	<title>Careers at Kron Development</title>
 	<meta charset="UTF-8">
+	<meta name="description" content="Discover remote and hybrid roles with Kron Development. Build fintech products that ship securely and at scale.">
+	<meta name="author" content="Kron Development">
 	<meta name="format-detection" content="telephone=no">
 	<!-- <style>body{opacity: 0;}</style> -->
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css?_v=20230327195509" />
 	<link rel="stylesheet" href="css/style.min.css?_v=20230327195509">
+	<link rel="stylesheet" href="css/theme.css">
 	<link rel="shortcut icon" href="favicon.ico">
 	<!-- <meta name="robots" content="noindex, nofollow"> -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,6 +26,7 @@
 						<ul class="menu__items">
 							<li class="menu__item"><a href="index.html">about us.</a></li>
 							<li class="menu__item"><a href="careers.html">careers.</a></li>
+							<li class="menu__item"><a href="projects.html">projects.</a></li>
 							<li class="menu__item"><a href="contacts.html">contacts.</a></li>
 							<li class="menu__item menu__item_gradient"><a href="kronstories.html">#kronstories</a></li>
 						</ul>
@@ -90,40 +94,40 @@
 						</div>
 						<div class="job-listing__positions">
 
-							<div class="job-listing__position position-job" data-popup="#jobs-popup" data-quantity="3" data-first-title="Backend" data-second-title="Developers">
+							<div class="job-listing__position position-job" role="button" tabindex="0" aria-controls="jobs-popup" data-popup="#jobs-popup" data-role="backend-engineer">
 								<div class="position-job__wrapper  block-cross-in">
-									<div class="position-job__title">Backend Developers</div>
-									<div class="position-job__description">3 positions</div>
+									<div class="position-job__title">Senior Backend Engineer</div>
+									<div class="position-job__description">2 openings · Kotlin or Node.js</div>
 								</div>
 							</div>
-							<div class="job-listing__position position-job" data-popup="#jobs-popup" data-quantity="2" data-first-title="Frontend" data-second-title="Developers">
+							<div class="job-listing__position position-job" role="button" tabindex="0" aria-controls="jobs-popup" data-popup="#jobs-popup" data-role="frontend-engineer">
 								<div class="position-job__wrapper  block-cross-in">
-									<div class="position-job__title">Frontend Developers</div>
-									<div class="position-job__description">2 positions</div>
+									<div class="position-job__title">Senior Frontend Engineer</div>
+									<div class="position-job__description">2 openings · React &amp; TypeScript</div>
 								</div>
 							</div>
-							<div class="job-listing__position position-job" data-popup="#jobs-popup" data-quantity="1" data-first-title="QA">
+							<div class="job-listing__position position-job" role="button" tabindex="0" aria-controls="jobs-popup" data-popup="#jobs-popup" data-role="qa-lead">
 								<div class="position-job__wrapper  block-cross-in">
-									<div class="position-job__title">QA</div>
-									<div class="position-job__description">1 position</div>
+									<div class="position-job__title">QA Lead</div>
+									<div class="position-job__description">1 opening · Automation focused</div>
 								</div>
 							</div>
-							<div class="job-listing__position position-job" data-popup="#jobs-popup" data-quantity="0" data-first-title="UX/UI" data-second-title="Designers">
+							<div class="job-listing__position position-job" role="button" tabindex="0" aria-controls="jobs-popup" data-popup="#jobs-popup" data-role="product-designer">
 								<div class="position-job__wrapper  block-cross-in">
-									<div class="position-job__title">UX/UI Designers</div>
-									<div class="position-job__description">0 positions. but you can send us a resume</div>
+									<div class="position-job__title">Product Designer</div>
+									<div class="position-job__description">Pipeline role · Accepting portfolios</div>
 								</div>
 							</div>
-							<div class="job-listing__position position-job" data-popup="#jobs-popup" data-quantity="1" data-first-title="HR">
+							<div class="job-listing__position position-job" role="button" tabindex="0" aria-controls="jobs-popup" data-popup="#jobs-popup" data-role="people-partner">
 								<div class="position-job__wrapper  block-cross-in">
-									<div class="position-job__title">HR</div>
-									<div class="position-job__description">1 position</div>
+									<div class="position-job__title">People Operations Partner</div>
+									<div class="position-job__description">1 opening · Remote-friendly</div>
 								</div>
 							</div>
-							<div class="job-listing__position position-job" data-popup="#jobs-popup" data-quantity="0" data-first-title="Data" data-second-title="Analysts">
+							<div class="job-listing__position position-job" role="button" tabindex="0" aria-controls="jobs-popup" data-popup="#jobs-popup" data-role="data-analyst">
 								<div class="position-job__wrapper  block-cross-in">
-									<div class="position-job__title">Data Analysts</div>
-									<div class="position-job__description">0 positions. but you can send us a resume</div>
+									<div class="position-job__title">Product Data Analyst</div>
+									<div class="position-job__description">1 opening · Product analytics</div>
 								</div>
 							</div>
 
@@ -131,8 +135,61 @@
 					</section>
 
 					<!-- //=== cv-form = section ================================================================== -->
-					<section class="cv-form form">
-
+					<section class="cv-form form" id="apply">
+						<div class="form-card block-cross-out">
+							<div class="form-card__intro">
+								<div class="form-card__title title">apply <span class="text_grey">now</span><span class="text-accent_orange">/</span>
+								</div>
+								<p class="form-card__lead text_grey">Tell us about your superpower, where you thrive, and the kind of product impact you want to make next.</p>
+								<div class="form-card__role text_grey">Selected role: <span class="form__selected-role">General application</span></div>
+							</div>
+							<form name="apply" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form-card__form">
+								<input type="hidden" name="form-name" value="apply">
+								<input type="hidden" name="role" id="job-role-input" value="General application">
+								<p class="form-card__honeypot">
+									<label>Don’t fill this out if you're human:
+										<input name="bot-field" autocomplete="off">
+									</label>
+								</p>
+								<div class="form-card__grid">
+									<label class="form-card__field">
+										<span>Full name*</span>
+										<input type="text" name="name" required autocomplete="name">
+									</label>
+									<label class="form-card__field">
+										<span>Work email*</span>
+										<input type="email" name="email" required autocomplete="email">
+									</label>
+									<label class="form-card__field">
+										<span>Primary location*</span>
+										<input type="text" name="location" required placeholder="City · Country">
+									</label>
+									<label class="form-card__field">
+										<span>Preferred way of working</span>
+										<select name="workPreference">
+											<option value="Hybrid (London)">Hybrid (London)</option>
+											<option value="Remote (EMEA)">Remote (EMEA)</option>
+											<option value="Remote (AMER)">Remote (AMER)</option>
+											<option value="Open to relocate">Open to relocate</option>
+										</select>
+									</label>
+									<label class="form-card__field form-card__field_wide">
+										<span>Portfolio, GitHub or case study link</span>
+										<input type="url" name="portfolio" placeholder="https://">
+									</label>
+									<label class="form-card__field form-card__field_wide">
+										<span>What should we know about your impact?*</span>
+										<textarea name="message" required rows="5" placeholder="Share the outcomes you’re most proud of..."></textarea>
+									</label>
+									<label class="form-card__checkbox">
+										<input type="checkbox" name="newsletter">
+										<span>Keep me posted on future roles and community events.</span>
+									</label>
+								</div>
+								<button type="submit" class="form-card__submit">Submit application</button>
+								<p class="form-card__footnote text_grey">We respond to every application within 5 business days. Need a quicker answer? Email <a href="mailto:talent@krondev.com">talent@krondev.com</a>.</p>
+							</form>
+						</div>
 					</section>
 
 					<!-- //=== CASCADE = section (tips for interview)================================================================== -->
@@ -280,14 +337,14 @@
 						</div>
 
 						<div class="relocate__text text-relocate">
-							<div class="text-relocate__main  text-accent_aqua">We can help you move to Dubai</div>
+							<div class="text-relocate__main  text-accent_aqua">We can help you settle in London</div>
 							<div class="text-relocate__hashes">#TravelAssistance #LogisticsSupport #AccommodationSupport
 								#LegalAssistance #FamilyRelocationSupport #SettlingIn #LeisureActivities #LanguageStudies</div>
 						</div>
 
 						<div class="relocate__segment relocate__segment_three-columns">
 							<div class="relocate__unit column-unit">
-								<div class="column-unit__title">Come see Dubai with us</div>
+								<div class="column-unit__title">Come explore London with us</div>
 								<div class="column-unit__image">
 									<picture><source srcset="img/stories/photo-4.webp" type="image/webp"><img src="img/stories/photo-4.jpg" alt="Night City Lights"></picture>
 								</div>
@@ -330,6 +387,7 @@
 						<ul class="menu-footer__items">
 							<li class="menu-footer__item"><a href="index.html">about us.</a></li>
 							<li class="menu-footer__item"><a href="careers.html">careers.</a></li>
+							<li class="menu-footer__item"><a href="projects.html">projects.</a></li>
 							<li class="menu-footer__item"><a href="contacts.html">contacts.</a></li>
 							<li class="menu-footer__item menu-footer__item_gradient"><a href="kronstories.html">#kronstories</a></li>
 						</ul>
@@ -349,24 +407,26 @@
 						<div class="animated-line"></div>
 					</div>
 
-					<div class="popup__title">Backend <span class="text_grey">Developers</span><span class="text-accent_orange">/</span></div>
+					<div class="popup__title"><span class="popup__title-role">Role title</span> <span class="text_grey popup__title-location">Location</span><span class="text-accent_orange">/</span></div>
+					<div class="popup__meta">
+						<span class="popup__meta-item">Team: <span class="popup__meta-team">—</span></span>
+						<span class="popup__meta-item">Open positions: <span class="popup__meta-openings">—</span></span>
+						<span class="popup__meta-item">Stack: <span class="popup__meta-stack">—</span></span>
+					</div>
 					<div class="popup__text-wrapper block-cross-out">
 						<div class="popup__text text-popup">
-							<div class="text-popup__description">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ex corrupti
-								incidunt modi ipsa totam culpa numquam fuga nisi nihil quam voluptas, doloremque reprehenderit odio qui.
-							</div>
-							<ul class="text-popup__features triangeled-list">
-								<li class="triangeled-list__item">The team uses: <br>Lorem, ipsum, dolor, sit amet.</li>
-								<li class="triangeled-list__item">Primary responsibilities: <br>Lorem, amet, dolor sit.</li>
+							<div class="text-popup__description popup__summary">Select a role to see details.</div>
+							<ul class="text-popup__features triangeled-list popup__highlights">
+								<li class="triangeled-list__item">What you'll work on will appear here.</li>
+								<li class="triangeled-list__item">Key impact areas will appear here.</li>
 							</ul>
 						</div>
 					</div>
-
-					<!-- <a href="#" class="position-button">
-					<div class="position-button__title">Backend Developer (Node.js)</div>
-					<div class="position-button__link">view</div>
-					<picture><source srcset="img/careers/team-bg.webp" type="image/webp"><img class="position-button__bg" src="img/careers/team-bg.jpg" alt=""></picture>
-				</a> -->
+					<a href="#apply" class="apply-link">
+						<div class="apply-link__title">Apply for this role</div>
+						<div class="apply-link__cta">scroll to form</div>
+						<picture><source srcset="img/careers/team-bg.webp" type="image/webp"><img class="apply-link__bg" src="img/careers/team-bg.jpg" alt="Team at work"></picture>
+					</a>
 
 				</div>
 			</div>
@@ -377,6 +437,7 @@
 	<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12?_v=20230327195509"></script>
 
 	<script src="js/app.min.js?_v=20230327195509"></script>
+	<script src="js/theme.js"></script>
 </body>
 
 </html>

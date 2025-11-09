@@ -2,12 +2,15 @@
 <html lang="en">
 
 <head>
-	<title>Contacts</title>
+	<title>Contact Kron Development</title>
 	<meta charset="UTF-8">
+	<meta name="description" content="Reach Kron Development in London, UK to talk about your next fintech product or partnership. Remote availability across the UK, Europe, and North America.">
+	<meta name="author" content="Kron Development">
 	<meta name="format-detection" content="telephone=no">
 	<!-- <style>body{opacity: 0;}</style> -->
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css?_v=20230327195509" />
 	<link rel="stylesheet" href="css/style.min.css?_v=20230327195509">
+	<link rel="stylesheet" href="css/theme.css">
 	<link rel="shortcut icon" href="favicon.ico">
 	<!-- <meta name="robots" content="noindex, nofollow"> -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,6 +26,7 @@
 						<ul class="menu__items">
 							<li class="menu__item"><a href="index.html">about us.</a></li>
 							<li class="menu__item"><a href="careers.html">careers.</a></li>
+							<li class="menu__item"><a href="projects.html">projects.</a></li>
 							<li class="menu__item"><a href="contacts.html">contacts.</a></li>
 							<li class="menu__item menu__item_gradient"><a href="kronstories.html">#kronstories</a></li>
 						</ul>
@@ -38,15 +42,85 @@
 						contacts<span class="text-accent_orange">/</span>
 					</div>
 
-					<div class="contacts__map map">Map loading...
-						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3035.947105915012!2d55.26471716178282!3d25.190745306465683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69e6210b5677%3A0xdad1e659eb21baa8!2sExecutive%20Tower%20C!5e0!3m2!1sru!2sua!4v1678101739140!5m2!1sru!2sua" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-					</div>
+					<section class="contact-panel">
+						<div class="contact-panel__grid">
+							<div class="contact-panel__card block-cross-out">
+								<h2 class="contact-panel__heading">Project partnerships</h2>
+								<p class="contact-panel__body text_grey">Share a few details and we’ll reply within one business day with next steps or schedule an intro call.</p>
+								<dl class="contact-panel__details">
+									<div>
+										<dt>Email</dt>
+										<dd><a href="mailto:info@krondev.com">info@krondev.com</a></dd>
+									</div>
+									<div>
+										<dt>Phone</dt>
+										<dd><a href="tel:+442079460990">+44 20 7946 0990</a></dd>
+									</div>
+									<div>
+										<dt>HQ</dt>
+										<dd>90 High Holborn, London WC1V 6LJ</dd>
+									</div>
+									<div>
+										<dt>Global</dt>
+										<dd>Remote teams across the UK · Europe · North America</dd>
+									</div>
+								</dl>
+								<p class="contact-panel__footer text_grey">Prefer email? Write directly to <a href="mailto:ceo@krondev.com">ceo@krondev.com</a>.</p>
+							</div>
+							<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-panel__form block-cross-out">
+								<input type="hidden" name="form-name" value="contact">
+								<p class="contact-panel__honeypot">
+									<label>Don’t fill this out if you’re human: <input name="bot-field"></label>
+								</p>
+								<div class="contact-panel__grid-fields">
+									<label class="contact-panel__field">
+										<span>Full name*</span>
+										<input type="text" name="name" required autocomplete="name">
+									</label>
+									<label class="contact-panel__field">
+										<span>Company*</span>
+										<input type="text" name="company" required>
+									</label>
+									<label class="contact-panel__field">
+										<span>Work email*</span>
+										<input type="email" name="email" required autocomplete="email">
+									</label>
+									<label class="contact-panel__field">
+										<span>Project type*</span>
+										<select name="projectType" required>
+											<option value="">Select</option>
+											<option value="Payments platform">Payments platform</option>
+											<option value="Core banking modernization">Core banking modernization</option>
+											<option value="Compliance &amp; risk tooling">Compliance &amp; risk tooling</option>
+											<option value="Product discovery">Product discovery</option>
+											<option value="Something else">Something else</option>
+										</select>
+									</label>
+									<label class="contact-panel__field">
+										<span>Target launch</span>
+										<input type="text" name="timeline" placeholder="Q1 2026">
+									</label>
+									<label class="contact-panel__field contact-panel__field_wide">
+										<span>How can we help?*</span>
+										<textarea name="message" rows="5" required placeholder="Share context, goals, and any timelines we should know about."></textarea>
+									</label>
+									<label class="contact-panel__checkbox">
+										<input type="checkbox" name="nda">
+										<span>I’d like to sign an NDA before sharing additional detail.</span>
+									</label>
+								</div>
+								<button type="submit" class="contact-panel__submit">Send message</button>
+								<p class="contact-panel__footnote text_grey">By submitting you agree that we may store and process your data according to our privacy policy.</p>
+							</form>
+						</div>
+					</section>
 
-					<div class="contacts__text">
-						Email: <a href="mailto:info@krondev.com" target="_blank">info@krondev.com</a><br>
-						СЕО: John Doe<br>
-						UAE, Dubai, Executive Tower&nbspC, office&nbsp17
-					</div>
+					<section class="contacts__map map">
+						<h2 class="map__title text_grey">Visit our London HQ</h2>
+						<div class="map__frame">
+							<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19801.099469157065!2d-0.12859590000000002!3d51.51731660000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604c7ed3f62eb%3A0x68cb85fa5091d8e0!2sHolborn%2C%20London!5e0!3m2!1sen!2suk!4v1731158400000!5m2!1sen!2suk" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Kron Development office location"></iframe>
+						</div>
+					</section>
 				</div>
 			</div>
 
@@ -58,6 +132,7 @@
 						<ul class="menu-footer__items">
 							<li class="menu-footer__item"><a href="index.html">about us.</a></li>
 							<li class="menu-footer__item"><a href="careers.html">careers.</a></li>
+							<li class="menu-footer__item"><a href="projects.html">projects.</a></li>
 							<li class="menu-footer__item"><a href="contacts.html">contacts.</a></li>
 							<li class="menu-footer__item menu-footer__item_gradient"><a href="kronstories.html">#kronstories</a></li>
 						</ul>
@@ -73,6 +148,7 @@
 	<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12?_v=20230327195509"></script>
 
 	<script src="js/app.min.js?_v=20230327195509"></script>
+	<script src="js/theme.js"></script>
 </body>
 
 </html>

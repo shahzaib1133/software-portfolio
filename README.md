@@ -1,20 +1,76 @@
-# KRON-Dev (IT company)
-Fully adaptive, cross-browser, and user-friendly multi-page website for an esteemed international IT company. Made using modern solutions and technologies, the website delivers a seamless browsing experience, ensuring compatibility across different devices and browsers
+# Kron Development Marketing Site
 
-You can <a href="https://demgam.github.io/HEALTHY_SWITCHER/" target="_blank">see it there</a>
+Modernised landing, projects, careers, and contact experience for the London-based Kron Development fintech studio. The site is fully static, loads quickly, and now ships with Netlify-ready forms, refreshed content, and improved accessibility.
 
-<h2>
-  🔧 Used Technologies & Tools
-</h2>
+![Kron Development preview](img/home/welcome/media-1.webp)
 
-<p align="center">
-  <a href="https://www.w3.org/html/" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5"></a>
-  <a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="javascript"></a>
-  <a href="https://sass-lang.com" target="_blank"><img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="sass"></a>
-  <a href="https://git-scm.com" target="_blank"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git"></a>
-  <a href="https://www.npmjs.com" target="_blank"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"></a>
-</p>
-<p align="center">
-<img src="https://raw.githubusercontent.com/DemGam/Front-End-Portfolio/main/img/works/kron-dev.png" alt="KRON-Dev cover"/>
-</p>
+## ✨ What’s new
+
+- Refreshed brand copy, CTA flow, and testimonials on `index.html`.
+- Added a `projects.html` case studies hub highlighting UK-led engagements across web, AI, blockchain, mobile, and cloud.
+- Dynamic job descriptions and Netlify-ready application form on `careers.html`.
+- Contact form with spam protection and updated office details on `contacts.html`.
+- Lightweight visual refresh via `css/theme.css` layered on top of the original styles.
+- Deployment-ready guidance for GitHub Pages and Netlify.
+
+## 🗂 Project structure
+
+```
+├── index.html          # Landing page
+├── careers.html        # Careers page + job application form
+├── contacts.html       # Contact form + London office map
+├── projects.html       # Case studies & project highlights
+├── kronstories.html    # Culture gallery
+├── css/
+│   ├── style.css       # Base styles (auto-generated)
+│   ├── style.min.css   # Minified legacy styles
+│   └── theme.css       # New visual refresh + form styles
+└── js/
+    ├── app.min.js      # Existing interactions (slider, popups, etc.)
+    └── theme.js        # New enhancements (job data + form helpers)
+```
+
+## 🚀 Run locally
+
+Drag any HTML file into your browser or use a lightweight static server:
+
+```bash
+# Python
+python3 -m http.server
+
+# or Node
+npx serve .
+```
+
+Then open [http://localhost:8000/](http://localhost:8000/) (or whatever port your server prints).
+
+## 🌐 Deploy
+
+### GitHub Pages
+
+1. Push the `KRON-Dev` folder to a GitHub repository.
+2. In **Settings → Pages**, choose the `main` branch and `/root` directory.
+3. Wait for the build to finish; the site will be live at `https://<username>.github.io/<repo>/`.
+
+### Netlify
+
+1. Zip or select the `KRON-Dev` folder when creating a new Netlify site.
+2. Build command: _none_ (leave empty). Publish directory: `KRON-Dev`.
+3. Netlify auto-detects the embedded forms (`contact`, `apply`). Test submissions from the deployed URL.
+
+## 🧰 Tech stack
+
+- HTML5, modern semantic structure
+- CSS3 with custom theming layer
+- Vanilla JavaScript (no frameworks required)
+- Swiper.js, Rellax.js, Typed.js (existing animations)
+
+## ✅ Checklist
+
+- [x] Responsive up to 360px
+- [x] Accessible text alternatives and interactive states
+- [x] SEO-ready metadata
+- [x] Netlify form handling with honeypot spam protection
+- [x] Works without build tooling
+
+Questions or ideas? Open a PR or reach out at [info@krondev.com](mailto:info@krondev.com).
